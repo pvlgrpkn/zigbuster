@@ -1,0 +1,9 @@
+# Zig build artifacts
+.zig-cache/
+zig-out/
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
